@@ -1,2 +1,2 @@
-# doc-art-studio-pro
+# doc studio-pro
 Creation de studio one 
